@@ -1,0 +1,8 @@
+/* Estilo para que la transición de las notas se vea suave */
+#notesList div {
+    transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}

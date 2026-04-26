@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mis Notas Pro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-8">
+    <div class="max-w-2xl mx-auto bg-white p-6 rounded shadow">
+        <h1 class="text-2xl font-bold mb-4 text-center">Gestor de Notas</h1>
+        
+        <div class="flex gap-2 mb-6 p-3 bg-blue-50 rounded">
+            <input id="cat-input" type="text" placeholder="Nueva categoría..." class="border p-2 flex-grow rounded">
+            <button onclick="addCategory()" class="bg-green-600 text-white px-4 py-2 rounded font-bold">+ Cat</button>
+        </div>
+
+        <div class="flex flex-col gap-2 mb-6">
+            <textarea id="note-input" placeholder="¿Qué tienes en mente?" class="border p-2 w-full rounded"></textarea>
+            <div class="flex gap-2">
+                <select id="note-category" class="border p-2 rounded flex-grow text-gray-600">
+                    <option value="">Sin Categoría</option>
+                </select>
+                <button onclick="createNote()" class="bg-blue-600 text-white px-6 py-2 rounded font-bold">Guardar Nota</button>
+            </div>
+        </div>
+
+        <div class="mb-4 flex flex-wrap gap-2 items-center border-b pb-4">
+            <span class="font-bold text-gray-600">Filtros:</span>
+            <button onclick="fetchNotes()" class="px-3 py-1 bg-gray-200 rounded-full text-sm hover:bg-gray-300">Todas</button>
+            <div id="cat-filters" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <div id="notes-container"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
